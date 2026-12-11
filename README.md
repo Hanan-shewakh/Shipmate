@@ -15,11 +15,11 @@ An agentic AI system that helps customers track shipments, estimate delivery tim
 | Item | Choice |
 |---|---|
 | Provider | Ollama (local) |
-| Model | `qwen2.5:7b` (alternative: `llama3.1:8b`) |
+| Model | `qwen2.5:3b` (alternative: `llama3.2:3b`) |
 | Why | Free, runs locally, data stays on the machine, supports tool calling |
 
 ```bash
-ollama pull qwen2.5:7b
+ollama pull qwen2.5:3b
 ```
 
 Small local models are weaker at tool calling than hosted APIs, so the system prompt is kept short and explicit about when each tool should be used.
@@ -74,10 +74,10 @@ Customer -> Agent (qwen2.5 + system prompt) -> chooses a tool
 ## Getting Started (planned)
 
 ```bash
-git clone <repo-url>
-cd shipmate
+git clone https://github.com/Hanan-shewakh/Shipmate.git
+cd Shipmate
 pip install -r requirements.txt
-ollama pull qwen2.5:7b
+ollama pull qwen2.5:3b
 python main.py
 ```
 
